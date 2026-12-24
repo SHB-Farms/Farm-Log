@@ -376,9 +376,21 @@
       "category": "truck",
       "year": "1999",
       "notes": "Napa Oil Filter 1791\nNapa Air Filter 6744\nNapa Fuel Filter 3626 and 3630",
-      "lastMaintenance": null,
-      "nextMaintenance": "2026-01-01",
-      "maintenanceHistory": []
+      "lastMaintenance": "2026-12-24",
+      "nextMaintenance": "2027-12-24",
+      "maintenanceHistory": [
+        {
+          "id": "MH-047404",
+          "date": "2026-12-24",
+          "type": "Service",
+          "mileage": 325649,
+          "hours": null,
+          "technician": "LRG",
+          "details": "Full DOT and oil, air, fuel filter change, greased and replaced coolant thermostats",
+          "updatedAt": "2026-12-24T22:40:47.404Z"
+        }
+      ],
+      "updatedAt": "2026-12-24T22:40:47.404Z"
     },
     {
       "id": "1FVACXDTXFHGG7437",
@@ -1986,5 +1998,5 @@
       "maintenanceHistory": []
     }
   ],
-  "timestamp": 1798139861101
+  "timestamp": 1798152047405
 }
